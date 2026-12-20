@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#121212">
-  <title>DRIVXI · Estado del Viaje</title>
+  <title>RDrivxi · Estado del Viaje</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -73,7 +73,7 @@
     @keyframes ringShake{0%,50%,100%{transform:rotate(0)}5%{transform:rotate(-14deg)}10%{transform:rotate(14deg)}15%{transform:rotate(-12deg)}20%{transform:rotate(12deg)}25%{transform:rotate(-6deg)}30%{transform:rotate(6deg)}35%{transform:rotate(0)}}
 
     /* ============================================================
-       [MODIFICACIÓN 1] ANIMACIÓN DE FONDO "DRIVXI FLOW"
+       [MODIFICACIÓN 1] ANIMACIÓN DE FONDO "RDrivxi FLOW"
        (ÚNICAMENTE EN EL FONDO DE LA TARJETA DE ESTADO DEL VIAJE)
        Capas: aurora de profundidad · malla en deriva · ruta viva con
        vehículo de luz · destello especular · micropartículas
@@ -475,7 +475,7 @@
   <header>
     <a href="#" id="btn-volver" class="brand">
       <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"><path d="M19 12H5M12 19l-7-7 7-7"/></svg>
-      <span>DRIVXI<small>Estado del viaje</small></span>
+      <span>RDrivxi<small>Estado del viaje</small></span>
     </a>
     <div class="header-acciones">
       <button class="btn-icon" id="btn-refrescar" title="Actualizar" aria-label="Actualizar">
@@ -491,7 +491,7 @@
   <main>
     <!-- ESTADO -->
     <section class="status-card" id="card-status">
-      <!-- [MODIFICACIÓN 1] ANIMACIÓN "DRIVXI FLOW" EN EL FONDO (ÚNICAMENTE EN ESTADO) -->
+      <!-- [MODIFICACIÓN 1] ANIMACIÓN "RDrivxi FLOW" EN EL FONDO (ÚNICAMENTE EN ESTADO) -->
       <div class="sonar-luxury on" id="sonar-status" aria-hidden="true">
         <div class="fx-aurora">
           <span class="fx-blob b1"></span>
@@ -558,15 +558,15 @@
     <section class="card" id="card-ofertas" style="display:none">
       <div class="card-title">Ofertas de conductores</div>
       <div class="ofertas-resumen">
-        <div><span class="kpi-label">Tu oferta</span><div class="ofertas-mi-precio" id="ofertas-mi-precio">$ 0</div></div>
+        <div><span class="kpi-label">Tu oferta</span><div class="ofertas-mi-precio" id="ofertas-mi-precio">$ 0.0 USD</div></div>
         <div class="ofertas-sugerida" id="ofertas-sugerida"></div>
       </div>
       <div class="ofertas-mejorar">
         <span class="ofertas-mejorar-label">¿Ningún conductor acepta? Mejora tu oferta</span>
         <div class="ofertas-mejorar-chips">
-          <button type="button" class="oferta-mas" data-delta="500">+500</button>
-          <button type="button" class="oferta-mas" data-delta="1000">+1.000</button>
-          <button type="button" class="oferta-mas" data-delta="2000">+2.000</button>
+          <button type="button" class="oferta-mas" data-delta="500">+0.1</button>
+          <button type="button" class="oferta-mas" data-delta="1000">+0.3</button>
+          <button type="button" class="oferta-mas" data-delta="2000">+0.6</button>
         </div>
       </div>
       <div class="ofertas-lista" id="ofertas-lista"></div>
@@ -656,7 +656,7 @@
         </div>
         <div class="kpi-tarifa">
           <span class="kpi-label">Tarifa total</span>
-          <div class="kpi-valor" id="txt-tarifa">$ 0</div>
+          <div class="kpi-valor" id="txt-tarifa">$ 0.0 USD</div>
         </div>
       </div>
       <div style="margin-top:10px;display:flex;gap:14px;flex-wrap:wrap">
@@ -777,7 +777,7 @@
     <div class="modal-box" style="text-align:center">
       <div class="modal-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.6a2 2 0 0 1-.5 2.1L8.1 9.7a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.8.3 1.7.5 2.6.6a2 2 0 0 1 1.9 2z"/></svg></div>
       <div class="llamada-estado" id="llamada-estado">Llamando…</div>
-      <div class="llamada-tiempo" id="llamada-tiempo">Llamada segura a través de DRIVXI</div>
+      <div class="llamada-tiempo" id="llamada-tiempo">Llamada segura a través de RDrivxi</div>
       <div class="modal-acciones">
         <button class="btn-action" id="llamada-aceptar" style="display:none"><span>Contestar</span></button>
         <button class="btn-action btn-danger" id="llamada-colgar"><span>Colgar</span></button>
@@ -887,7 +887,7 @@
     const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) => ({ '&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;' }[c]));
     const mismoId = (a, b) => a != null && b != null && String(a) === String(b);
     const lsJSON = (k) => { try { return JSON.parse(localStorage.getItem(k) || 'null'); } catch (e) { return null; } };
-    const formatoMoneda = (v) => { const n = Math.round(Number(v)); return '$ ' + (isFinite(n) ? n : 0).toLocaleString('es-CO'); };
+    const formatoMoneda = (v) => { const usd = Math.round((isFinite(Number(v)) ? Number(v) : 0) * 3.2 / 11000 * 10) / 10; return '$ ' + usd.toLocaleString('en-US', { minimumFractionDigits: 1, maximumFractionDigits: 1 }) + ' USD'; };
     const tarifaDelViaje = (v) => {
       if (!v) return 0;
       const campos = ['tarifa', 'tarifa_total', 'precio', 'precio_total', 'monto', 'costo'];
@@ -906,8 +906,8 @@
     }
 
     /* ============================================================
-       NOTIFICACIONES Y SONIDO DRIVXI (PASAJERO Y CONDUCTOR)
-       - Suena la melodía DRIVXI cuando cambia el estado del viaje.
+       NOTIFICACIONES Y SONIDO RDrivxi (PASAJERO Y CONDUCTOR)
+       - Suena la melodía RDrivxi cuando cambia el estado del viaje.
        - Muestra una notificación del sistema (barra del móvil) si la página no está a la vista.
        - Recibe los avisos push del service worker (sw.js) aunque la app esté en segundo plano o cerrada.
        ============================================================ */
@@ -916,8 +916,8 @@
     let propioEstado = null;     /* estado que el propio usuario acaba de aplicar: no se anuncia a sí mismo */
     const avisosEstado = new Set(); /* "idViaje-grupo" ya anunciados (evita sonidos duplicados) */
 
-    /* Melodía característica DRIVXI: [frecuencia Hz, inicio s, duración s] */
-    const MELODIA_DRIVXI = [
+    /* Melodía característica RDrivxi: [frecuencia Hz, inicio s, duración s] */
+    const MELODIA_RDrivxi = [
       [659.25, 0.00, 0.35], [880.00, 0.14, 0.35], [1108.73, 0.28, 0.35], [1318.51, 0.42, 0.75],
       [1108.73, 0.95, 0.35], [1318.51, 1.09, 0.35], [1760.00, 1.23, 1.10]
     ];
@@ -947,7 +947,7 @@
     function tocarMelodia(ctx, rep) {
       const t0 = ctx.currentTime + 0.05;
       for (let r = 0; r < rep; r++) {
-        MELODIA_DRIVXI.forEach((n) => tonoCampana(ctx, n[0], t0 + r * 2.6 + n[1], n[2], 0.3));
+        MELODIA_RDrivxi.forEach((n) => tonoCampana(ctx, n[0], t0 + r * 2.6 + n[1], n[2], 0.3));
       }
     }
 
@@ -1042,7 +1042,7 @@
       aceptado:    ['✅ ¡Conductor asignado!', 'Tu conductor aceptó el servicio y se prepara para recogerte.', '¡Conductor asignado!'],
       en_camino:   ['🚗 Tu conductor va en camino', 'Se dirige a tu punto de recogida. Ten a la mano tu PIN de seguridad.', 'Tu conductor va en camino'],
       en_progreso: ['🚖 Viaje en curso', 'Vas rumbo a tu destino. ¡Buen viaje!', 'Viaje en curso · ¡Buen viaje!'],
-      terminado:   ['🏁 Viaje finalizado', 'Gracias por viajar con DRIVXI. Toca para calificar tu experiencia.', 'Viaje finalizado'],
+      terminado:   ['🏁 Viaje finalizado', 'Gracias por viajar con RDrivxi. Toca para calificar tu experiencia.', 'Viaje finalizado'],
       cancelado:   ['❌ Viaje cancelado', 'Tu viaje fue cancelado. Puedes solicitar otro cuando quieras.', 'Tu viaje fue cancelado'],
       /* El conductor canceló un viaje ya aceptado: vuelve a estar disponible para otros conductores */
       solicitado:  ['🔄 Buscando otro conductor', 'Tu conductor canceló el viaje. Ya lo estamos mostrando a otros conductores cercanos.', 'Tu conductor canceló · buscando otro conductor']
@@ -1051,7 +1051,7 @@
       cancelado:   ['❌ Viaje cancelado', 'El pasajero canceló el viaje.', 'El pasajero canceló el viaje']
     };
 
-    /* Suena el tono DRIVXI, muestra un aviso y, si la página no está a la vista, una notificación del sistema.
+    /* Suena el tono RDrivxi, muestra un aviso y, si la página no está a la vista, una notificación del sistema.
        Una sola vez por cambio de estado. */
     function anunciarEstado(estado) {
       const v = viajeActual || {};
@@ -1086,7 +1086,7 @@
        Consultas tolerantes
        ============================================================ */
     const DEBUG = urlParams.get('debug') === '1';
-    const logDebug = function () { if (DEBUG) console.info.apply(console, ['[DRIVXI]'].concat(Array.prototype.slice.call(arguments))); };
+    const logDebug = function () { if (DEBUG) console.info.apply(console, ['[RDrivxi]'].concat(Array.prototype.slice.call(arguments))); };
     const tablasFallidas = new Set();
     const columnasTabla = new Map();
 
@@ -1153,13 +1153,13 @@
       c = c.replace(/[_\-.]+/g, ' ').replace(/\s+/g, ' ').trim();
       if (/moto\s*deliver|delivery|domicili|paqueter|mensajer|reparto|envio/.test(c)) return 'moto_delivery';
       if (/moto\s*taxi|\bmoto\b/.test(c)) return 'moto_taxi';
-      // DRIVXI AUTO (auto particular). Los registros antiguos de «Taxi Carga» también pasan a DRIVXI AUTO.
+      // RDrivxi AUTO (auto particular). Los registros antiguos de «Taxi Carga» también pasan a RDrivxi AUTO.
       if (/drivxi\s*auto|particular|carga|mudanza|camion|furgon|encomienda/.test(c)) return 'auto_particular';
       if (/taxi\s*auto|\bauto\b|\btaxi\b|\bcarro\b|\bcoche\b|sedan/.test(c)) return 'taxi_auto';
       return null;
     }
     function etiquetaServicio(clave) {
-      return { moto_taxi:'Moto Taxi', moto_delivery:'Moto Delivery', taxi_auto:'Taxi Auto', auto_particular:'DRIVXI AUTO' }[clave] || 'Servicio DRIVXI';
+      return { moto_taxi:'Moto Taxi', moto_delivery:'Moto Delivery', taxi_auto:'Taxi Auto', auto_particular:'RDrivxi AUTO' }[clave] || 'Servicio RDrivxi';
     }
 
     /* ============================================================
@@ -1202,7 +1202,7 @@
     }
     const correoDe = (u) => (u && (u.email || u.correo)) || null;
 
-    /* En DRIVXI: viajes.conductor_id → conductores.id ; conductores.usuario_id → usuarios.id */
+    /* En RDrivxi: viajes.conductor_id → conductores.id ; conductores.usuario_id → usuarios.id */
     const COLS_DOC = 'id,usuario_id,conductor_id,tipo_servicio,marca,modelo,anio,placa,foto_vehiculo';
     async function filaPorLlave(tabla, llave, valor, columnas) {
       if (valor == null) return null;
@@ -1311,7 +1311,7 @@ function obtenerFotoVehiculo(info, v) {
     let infoContraparte = null;
     function pintarPersona(info) {
       infoContraparte = info;
-      const nombre = info.nombre || 'Usuario DRIVXI';
+      const nombre = info.nombre || 'Usuario RDrivxi';
       personaNombre.textContent = nombre;
       personaSub.textContent = info.sub || '';
       personaFoto.src = info.foto || avatarDe(nombre);
@@ -1409,7 +1409,7 @@ function obtenerFotoVehiculo(info, v) {
       const st = await estadisticasUsuario(id, 'conductor', info.usuarioId);
 
       const nombre = [u && (u.nombre || u.nombres), u && (u.apellido || u.apellidos)].filter(Boolean).join(' ').trim()
-        || (u && (u.usuario || correoDe(u))) || 'Conductor DRIVXI';
+        || (u && (u.usuario || correoDe(u))) || 'Conductor RDrivxi';
 
       const PAT_PLACA = /placa|matricul|patente/i;
       const placa = valorPorPatron(veh, PAT_PLACA) || valorPorPatron(doc, PAT_PLACA) ||
@@ -1427,7 +1427,7 @@ function obtenerFotoVehiculo(info, v) {
       pintarPersona({
         rol: 'conductor',
         nombre: nombre,
-        sub: 'Conductor verificado DRIVXI',
+        sub: 'Conductor verificado RDrivxi',
         foto: (u && (u.foto || u.foto_url)) || FOTO_REPO_GITHUB,
         tipo_servicio: tipoServ,
         vehiculo: [marca, modelo, anio].filter(Boolean).join(' '),
@@ -1442,12 +1442,12 @@ function obtenerFotoVehiculo(info, v) {
     async function cargarPerfilPasajero(id) {
       const [u, st] = await Promise.all([buscarUsuario(id), estadisticasUsuario(id, 'pasajero')]);
       const nombre = [u && (u.nombre || u.nombres), u && (u.apellido || u.apellidos)].filter(Boolean).join(' ').trim()
-        || (u && (u.usuario || correoDe(u))) || 'Pasajero DRIVXI';
+        || (u && (u.usuario || correoDe(u))) || 'Pasajero RDrivxi';
 
       pintarPersona({
         rol: 'pasajero',
         nombre: nombre,
-        sub: 'Pasajero verificado DRIVXI',
+        sub: 'Pasajero verificado RDrivxi',
         foto: (u && (u.foto || u.foto_url)) || FOTO_REPO_GITHUB,
         calificacion: st.promedio != null ? st.promedio.toFixed(1) : null,
         totalCalif: st.total
@@ -1462,8 +1462,8 @@ function obtenerFotoVehiculo(info, v) {
       solicitado: ['Buscando conductor', 'Esperando conductor', 'Tu solicitud está visible para los conductores cercanos.'],
       aceptado:   ['Viaje aceptado', 'Viaje aceptado', 'El conductor tomó tu servicio y se prepara para recogerte.'],
       en_camino:  ['Conductor en camino', 'Conductor en camino', 'El vehículo se dirige al punto de recogida.'],
-      en_progreso:['En curso', 'En curso hacia el destino', 'Vas a bordo. ¡Disfruta el trayecto con DRIVXI!'],
-      terminado:  ['Viaje finalizado', '¡Has llegado a tu destino!', 'Viaje completado exitosamente. Gracias por usar DRIVXI.'],
+      en_progreso:['En curso', 'En curso hacia el destino', 'Vas a bordo. ¡Disfruta el trayecto con RDrivxi!'],
+      terminado:  ['Viaje finalizado', '¡Has llegado a tu destino!', 'Viaje completado exitosamente. Gracias por usar RDrivxi.'],
       cancelado:  ['Cancelado', 'Viaje cancelado', 'Esta solicitud fue cancelada.']
     };
 
@@ -1473,8 +1473,8 @@ function obtenerFotoVehiculo(info, v) {
         solicitado:  'Estamos mostrando tu solicitud a los conductores cercanos. Te avisaremos apenas uno la acepte.',
         aceptado:    '¡Listo! Un conductor aceptó tu viaje y ya se alista para recogerte.',
         en_camino:   'Tu conductor se dirige al punto de recogida. Ten a la mano tu PIN de seguridad.',
-        en_progreso: 'Vas a bordo rumbo a tu destino. Relájate y disfruta el trayecto con DRIVXI.',
-        terminado:   '¡Llegaste a tu destino! Gracias por viajar con DRIVXI.',
+        en_progreso: 'Vas a bordo rumbo a tu destino. Relájate y disfruta el trayecto con RDrivxi.',
+        terminado:   '¡Llegaste a tu destino! Gracias por viajar con RDrivxi.',
         cancelado:   'Esta solicitud fue cancelada. Puedes pedir un nuevo servicio cuando lo necesites.'
       },
       conductor: {
@@ -1482,7 +1482,7 @@ function obtenerFotoVehiculo(info, v) {
         aceptado:    'Tomaste este servicio. Dirígete al punto de recogida del pasajero.',
         en_camino:   'Vas rumbo al punto de recogida. Al llegar, solicita el PIN de 4 dígitos al pasajero.',
         en_progreso: 'Pasajero a bordo. Conduce con seguridad hasta el destino acordado.',
-        terminado:   'Viaje completado con éxito. ¡Gracias por conducir con DRIVXI!',
+        terminado:   'Viaje completado con éxito. ¡Gracias por conducir con RDrivxi!',
         cancelado:   'Este viaje fue cancelado y ya no está asignado a ti.'
       }
     };
@@ -1504,17 +1504,17 @@ function obtenerFotoVehiculo(info, v) {
         return;
       }
 
-      /* Si el estado cambió respecto a la lectura anterior: suena el tono DRIVXI y se avisa (pasajero y conductor) */
+      /* Si el estado cambió respecto a la lectura anterior: suena el tono RDrivxi y se avisa (pasajero y conductor) */
       detectarCambioEstado(estado);
 
       /* Ruta, servicio y tarifa */
       $('txt-origen').textContent = viajeActual.origen_nombre || 'Origen no especificado';
       $('txt-destino').textContent = viajeActual.destino_nombre || 'Destino no especificado';
       const clave = normalizarClaveServicio(viajeActual.tipo_servicio || viajeActual.nombre_servicio);
-      // Servicio con mascota: se muestra «DRIVXI TAXI · Con mascota» con la huella
+      // Servicio con mascota: se muestra «RDrivxi TAXI · Con mascota» con la huella
       const conMascota = viajeActual.con_mascota === true || /mascota/i.test(String(viajeActual.nombre_servicio || ''));
       const nombreServicio = conMascota
-        ? (/mascota/i.test(String(viajeActual.nombre_servicio || '')) ? viajeActual.nombre_servicio : (viajeActual.tipo_servicio || 'DRIVXI TAXI') + ' · Con mascota')
+        ? (/mascota/i.test(String(viajeActual.nombre_servicio || '')) ? viajeActual.nombre_servicio : (viajeActual.tipo_servicio || 'RDrivxi TAXI') + ' · Con mascota')
         : (viajeActual.tipo_servicio || viajeActual.nombre_servicio || etiquetaServicio(clave));
       $('txt-servicio').innerHTML = (conMascota ? SVG.mascota : (ICONO_SERVICIO[clave] || SVG.ruta)) + '<span>' + esc(nombreServicio) + '</span>';
       $('txt-tarifa').textContent = formatoMoneda(tarifaDelViaje(viajeActual));
@@ -1550,7 +1550,7 @@ function obtenerFotoVehiculo(info, v) {
       if (rolUsuario === 'conductor') {
         tituloPersona.textContent = 'Datos del pasajero';
         if (viajeActual.pasajero_id != null) cargarPerfilPasajero(viajeActual.pasajero_id);
-        else pintarPersona({ rol:'pasajero', nombre:'Pasajero DRIVXI', sub:'Sin datos registrados' });
+        else pintarPersona({ rol:'pasajero', nombre:'Pasajero RDrivxi', sub:'Sin datos registrados' });
       } else {
         tituloPersona.textContent = 'Información del conductor';
         if (viajeActual.conductor_id != null) cargarPerfilConductor(viajeActual.conductor_id);
@@ -1706,7 +1706,7 @@ function obtenerFotoVehiculo(info, v) {
       card.style.display = 'block';
       $('ofertas-mi-precio').textContent = formatoMoneda(tarifaDelViaje(v));
       const sug = Number(v.tarifa_sugerida || 0);
-      $('ofertas-sugerida').innerHTML = sug ? 'Sugerida por DRIVXI<br><b>' + esc(formatoMoneda(sug)) + '</b>' : '';
+      $('ofertas-sugerida').innerHTML = sug ? 'Sugerida por RDrivxi<br><b>' + esc(formatoMoneda(sug)) + '</b>' : '';
       iniciarOfertas();
     }
 
@@ -1779,7 +1779,7 @@ function obtenerFotoVehiculo(info, v) {
       div.innerHTML =
         '<div class="oferta-conductor">' +
           '<img class="oferta-foto" alt="Conductor" src="' + avatarDe('D') + '">' +
-          '<div class="oferta-datos"><div class="oferta-nombre">Conductor DRIVXI</div><div class="oferta-sub">Cargando datos del conductor…</div></div>' +
+          '<div class="oferta-datos"><div class="oferta-nombre">Conductor RDrivxi</div><div class="oferta-sub">Cargando datos del conductor…</div></div>' +
           '<div class="oferta-precio"><b>' + esc(formatoMoneda(o.precio)) + '</b>' + etiquetaDif + '</div>' +
         '</div>' +
         '<div class="oferta-acciones">' +
@@ -1795,7 +1795,7 @@ function obtenerFotoVehiculo(info, v) {
         try {
           const info = await resolverConductor(o.conductor_id);
           const u = info.usuario || {}, doc = info.doc || {}, veh = info.vehiculo || {};
-          const nombre = [u.nombre || u.nombres, u.apellido || u.apellidos].filter(Boolean).join(' ').trim() || 'Conductor DRIVXI';
+          const nombre = [u.nombre || u.nombres, u.apellido || u.apellidos].filter(Boolean).join(' ').trim() || 'Conductor RDrivxi';
           const st = await estadisticasUsuario(o.conductor_id, 'conductor', info.usuarioId);
           const vehiculo = [doc.marca, doc.modelo || veh.modelo].filter(Boolean).join(' ');
           const placa = valorPorPatron(veh, /placa|matricul|patente/i) || valorPorPatron(doc, /placa|matricul|patente/i) || '';
@@ -1803,7 +1803,7 @@ function obtenerFotoVehiculo(info, v) {
           div.querySelector('.oferta-sub').textContent = [st.promedio != null ? '★ ' + st.promedio.toFixed(1) : '★ Nuevo', vehiculo, placa ? String(placa).toUpperCase() : ''].filter(Boolean).join(' · ');
           foto.src = u.foto || u.foto_url || avatarDe(nombre);
         } catch (e) {
-          div.querySelector('.oferta-sub').textContent = 'Conductor verificado DRIVXI';
+          div.querySelector('.oferta-sub').textContent = 'Conductor verificado RDrivxi';
         }
       })();
       return div;
@@ -2366,7 +2366,7 @@ function obtenerFotoVehiculo(info, v) {
     }
     function textoCompartir(pos) {
       const v = viajeActual || {}, c = infoContraparte || {};
-      const l = ['🚖 *Estoy en un viaje DRIVXI* (#' + viajeId + ')', ''];
+      const l = ['🚖 *Estoy en un viaje RDrivxi* (#' + viajeId + ')', ''];
       l.push('📍 *Origen:* ' + (v.origen_nombre || '—'));
       l.push('🏁 *Destino:* ' + (v.destino_nombre || '—'));
       if (c.nombre) l.push('👤 *Conductor:* ' + c.nombre);
@@ -2383,7 +2383,7 @@ function obtenerFotoVehiculo(info, v) {
     function abrirOpcionesCompartir(texto) {
       ultimoTextoCompartir = texto;
       const t = encodeURIComponent(texto);
-      const asunto = encodeURIComponent('Mi viaje DRIVXI #' + viajeId);
+      const asunto = encodeURIComponent('Mi viaje RDrivxi #' + viajeId);
       const enlace = encodeURIComponent(urlUbicacion(ultimaPos));
       const apps = [
         { n:'WhatsApp',           c:'#25d366', l:'W', u:'https://wa.me/?text=' + t,                              nueva:true  },
@@ -2404,7 +2404,7 @@ function obtenerFotoVehiculo(info, v) {
       ultimoTextoCompartir = texto;
       if (navigator.share) {
         try {
-          await navigator.share({ title: 'Mi viaje DRIVXI #' + viajeId, text: texto });
+          await navigator.share({ title: 'Mi viaje RDrivxi #' + viajeId, text: texto });
           cerrarModal('modal-compartir');
           mostrarToast('Ubicación compartida');
           return;
@@ -2579,7 +2579,7 @@ function obtenerFotoVehiculo(info, v) {
       prepararCanalChat();
       if (llamada.pc) return;
       $('llamada-estado').textContent = 'Llamando a ' + ((infoContraparte && infoContraparte.nombre) || 'tu contraparte') + '…';
-      $('llamada-tiempo').textContent = 'Llamada segura a través de DRIVXI';
+      $('llamada-tiempo').textContent = 'Llamada segura a través de RDrivxi';
       $('llamada-aceptar').style.display = 'none';
       abrirModal('modal-llamada');
       try {
@@ -2600,7 +2600,7 @@ function obtenerFotoVehiculo(info, v) {
           if (llamada.pc) { enviarSenal({ tipo: 'busy' }); return; }
           llamada.ofertaPendiente = p.sdp;
           $('llamada-estado').textContent = 'Llamada entrante de ' + (p.de === 'conductor' ? 'tu conductor' : 'tu pasajero');
-          $('llamada-tiempo').textContent = 'Llamada segura a través de DRIVXI';
+          $('llamada-tiempo').textContent = 'Llamada segura a través de RDrivxi';
           $('llamada-aceptar').style.display = 'flex';
           abrirModal('modal-llamada');
         } else if (p.tipo === 'answer' && llamada.pc) {
